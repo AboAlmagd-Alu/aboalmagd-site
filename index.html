@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F3864">
+<title>أبوالمجد لصناعة المطابخ والنوافذ | الإسكندرية</title>
+<meta name="description" content="مطابخ ألوميتال، شبابيك جرار ومفصلية، أبواب ألوميتال، كبائن شاور، غرف ملابس. قياس، تصميم 3D، تصنيع وتركيب في الإسكندرية.">
+<style>
+  :root{
+    --navy:#1F3864;
+    --navy-2:#16294A;
+    --paper:#FAF8F3;
+    --paper-2:#F1ECE2;
+    --line:#E2DCCF;
+    --accent:#9FC5E8;
+    --ink:#2A3542;
+    --muted:#6B7683;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--navy);
+    font-family:"SF Arabic","Geeza Pro","Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;
+    font-size:16px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
+  html,body{overflow-x:hidden}
+
+  /* header */
+  .site-head{border-bottom:1px solid var(--line);background:var(--paper)}
+  .head-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:16px}
+  .brand{display:flex;flex-direction:column;gap:2px;line-height:1.3}
+  .brand-name{font-size:18px;font-weight:700;letter-spacing:.01em}
+  .brand-sub{font-size:12.5px;color:var(--muted);font-weight:400}
+  .head-phone{
+    display:inline-flex;align-items:center;gap:8px;
+    border:1px solid var(--navy);border-radius:999px;
+    padding:8px 14px;font-size:14px;font-weight:600;direction:ltr;
+    font-variant-numeric:tabular-nums;white-space:nowrap;
+  }
+  .head-phone svg{width:15px;height:15px;flex:none}
+
+  /* hero */
+  .hero{padding-block:44px 40px}
+  .rule{width:56px;height:3px;background:var(--accent);border-radius:2px;margin-bottom:20px}
+  .eyebrow{font-size:12.5px;color:var(--muted);letter-spacing:.06em;margin:0 0 14px}
+  .hero h1{
+    margin:0;
+    font-size:clamp(24px,7.2vw,44px);
+    line-height:1.55;
+    font-weight:700;
+    letter-spacing:-.005em;
+    max-width:19em;
+  }
+  .hero h1 .num{color:var(--navy);white-space:nowrap}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    border-radius:999px;padding:13px 22px;
+    font-size:15px;font-weight:600;
+    border:1px solid var(--navy);
+  }
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-wa{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .btn-ghost{background:transparent;color:var(--navy)}
+
+  /* sections */
+  section{padding-block:40px}
+  .sec-head{margin-bottom:22px}
+  .sec-kicker{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-size:12.5px;color:var(--muted)}
+  .sec-kicker::before{content:"";width:22px;height:1.5px;background:var(--accent);display:block}
+  h2{margin:0;font-size:clamp(20px,5.4vw,27px);line-height:1.4;font-weight:700}
+
+  /* services */
+  .services{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+  .services li{background:var(--paper);padding:16px 14px;font-size:14.5px;font-weight:600;line-height:1.5;min-width:0;overflow-wrap:break-word}
+  .services li:last-child:nth-child(odd){grid-column:1/-1}
+  .services li span{display:block;font-size:12.5px;font-weight:400;color:var(--muted);margin-top:2px}
+
+  /* process */
+  .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:1px;background:var(--line);border:1px solid var(--line);counter-reset:s}
+  .steps li{background:var(--paper);display:flex;gap:14px;align-items:flex-start;padding:18px 16px;min-width:0}
+  .steps .n{
+    flex:none;margin-top:2px;width:30px;height:30px;border-radius:50%;
+    border:1.5px solid var(--accent);color:var(--navy);
+    display:grid;place-items:center;font-size:13.5px;font-weight:700;
+  }
+  .steps .t{display:block;font-size:15.5px;font-weight:600;line-height:1.5}
+  .steps .d{display:block;font-size:13.5px;color:var(--muted);font-weight:400;margin-top:3px;line-height:1.6}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .shot{
+    position:relative;margin:0;aspect-ratio:4/3;overflow:hidden;
+    background:var(--paper-2);border:1px solid var(--line);border-radius:2px;
+    display:grid;place-items:center;
+  }
+  .shot-label{font-size:12px;color:var(--muted);letter-spacing:.02em}
+  .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .18s ease}
+  .shot img.is-empty{opacity:0}
+
+  /* address */
+  .address{border:1px solid var(--line);padding:22px 20px;background:#fff}
+  .address .label{font-size:12.5px;color:var(--muted);margin:0 0 6px}
+  .address .line{font-size:16.5px;font-weight:600;line-height:1.7;margin:0}
+  .address .map{
+    display:inline-flex;align-items:center;gap:7px;margin-top:14px;
+    font-size:14px;font-weight:600;color:var(--navy);
+    border-bottom:1.5px solid var(--accent);padding-bottom:3px;
+  }
+  .address .map svg{width:15px;height:15px}
+
+  /* footer */
+  .site-foot{background:var(--navy);color:#fff;padding-block:34px 30px;margin-top:8px}
+  .site-foot a{color:#fff}
+  .foot-name{font-size:17px;font-weight:700;margin:0}
+  .foot-sub{font-size:12.5px;color:#B9C7DC;margin:4px 0 0}
+  .foot-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .foot-links a{
+    display:inline-flex;align-items:center;gap:8px;
+    border:1px solid rgba(255,255,255,.32);border-radius:999px;
+    padding:9px 15px;font-size:14px;
+  }
+  .foot-links svg{width:15px;height:15px;flex:none}
+  .foot-phone{direction:ltr;font-variant-numeric:tabular-nums}
+  .foot-legal{margin-top:24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);font-size:11.5px;color:#A8B8D0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .since{letter-spacing:.12em;font-size:11px;color:#A8B8D0}
+
+  @media (min-width:680px){
+    .wrap{padding:0 32px}
+    .head-in{padding-block:20px}
+    .brand-name{font-size:20px}
+    .hero{padding-block:64px 56px}
+    section{padding-block:56px}
+    .services{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .address{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:26px 26px}
+    .address .map{margin-top:0}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <div class="brand">
+      <span class="brand-name">أبوالمجد</span>
+      <span class="brand-sub">لصناعة المطابخ والنوافذ</span>
+    </div>
+    <a class="head-phone" href="tel:+201016236244" aria-label="اتصل بنا 01016236244">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span>01016236244</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="rule" aria-hidden="true"></div>
+    <p class="eyebrow">الإسكندرية · سيدي جابر</p>
+    <h1>بنحوّل المقاسات والأرقام لرسم <span class="num">3D</span> الأول، ومنها للحقيقة على طول.</h1>
+    <div class="hero-actions">
+      <a class="btn btn-wa" href="https://wa.me/201016236244">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.2-.3 0-.5.1-.6l.7-.8c.1-.2.1-.4 0-.6l-.9-2c-.2-.5-.4-.4-.6-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1 2.9 1.2 3.1c.1.2 1.9 3 4.6 4.1 2.2.9 2.7.7 3.2.7.5-.1 1.5-.6 1.7-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+        كلمنا على واتساب
+      </a>
+      <a class="btn btn-ghost" href="#gallery">شوف شغلنا</a>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">الخدمات</p>
+        <h2>بنعمل إيه</h2>
+      </div>
+      <ul class="services">
+        <li>مطابخ ألوميتال</li>
+        <li>كلادينج ٤.٤ مم للمطابخ</li>
+        <li>شبابيك جرار</li>
+        <li>شبابيك مفصلية</li>
+        <li>أبواب ألوميتال</li>
+        <li>شيش حصيرة</li>
+        <li>سلك</li>
+        <li>كبائن شاور</li>
+        <li>غرف ملابس</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">طريقة العمل</p>
+        <h2>بنشتغل إزاي</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="n">١</span>
+          <span>
+            <span class="t">معاينة وقياس</span>
+            <span class="d">بنقيس المكان على الأرض ونشوف التفاصيل.</span>
+          </span>
+        </li>
+        <li>
+          <span class="n">٢</span>
+          <span>
+            <span class="t">تصميم 3D تراه قبل التنفيذ</span>
+            <span class="d">بتشوف الشكل والقياسات قبل ما نبدأ.</span>
+          </span>
+        </li>
+        <li>
+          <span class="n">٣</span>
+          <span>
+            <span class="t">تصنيع في ورشتنا</span>
+            <span class="d">التقطيع والتجميع عندنا، مش عند حد تاني.</span>
+          </span>
+        </li>
+        <li>
+          <span class="n">٤</span>
+          <span>
+            <span class="t">تركيب وتسليم</span>
+            <span class="d">بنركّب ونسلّم المكان جاهز.</span>
+          </span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">من شغلنا</p>
+        <h2>شغل منفّذ</h2>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <span class="shot-label">صورة شغل</span>
+          <img src="images/work-1.jpg" alt="صورة شغل ١" loading="lazy" onerror="this.style.display='none'">
+        </figure>
+        <figure class="shot">
+          <span class="shot-label">صورة شغل</span>
+          <img src="images/work-2.jpg" alt="صورة شغل ٢" loading="lazy" onerror="this.style.display='none'">
+        </figure>
+        <figure class="shot">
+          <span class="shot-label">صورة شغل</span>
+          <img src="images/work-3.jpg" alt="صورة شغل ٣" loading="lazy" onerror="this.style.display='none'">
+        </figure>
+        <figure class="shot">
+          <span class="shot-label">صورة شغل</span>
+          <img src="images/work-4.jpg" alt="صورة شغل ٤" loading="lazy" onerror="this.style.display='none'">
+        </figure>
+        <figure class="shot">
+          <span class="shot-label">صورة شغل</span>
+          <img src="images/work-5.jpg" alt="صورة شغل ٥" loading="lazy" onerror="this.style.display='none'">
+        </figure>
+        <figure class="shot">
+          <span class="shot-label">صورة شغل</span>
+          <img src="images/work-6.jpg" alt="صورة شغل ٦" loading="lazy" onerror="this.style.display='none'">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="address">
+        <div>
+          <p class="label">المعرض والورشة</p>
+          <p class="line">٤١ شارع دارا، سيدي جابر، الإسكندرية</p>
+        </div>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=41%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%AF%D8%A7%D8%B1%D8%A7%D8%8C%20%D8%B3%D9%8A%D8%AF%D9%8A%20%D8%AC%D8%A7%D8%A8%D8%B1%D8%8C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          الموقع على الخريطة
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot-name">أبوالمجد لصناعة المطابخ والنوافذ</p>
+    <p class="foot-sub">٤١ شارع دارا، سيدي جابر، الإسكندرية</p>
+    <div class="foot-links">
+      <a href="tel:+201016236244">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span class="foot-phone">01016236244</span>
+      </a>
+      <a href="https://wa.me/201016236244">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.2-.3 0-.5.1-.6l.7-.8c.1-.2.1-.4 0-.6l-.9-2c-.2-.5-.4-.4-.6-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1 2.9 1.2 3.1c.1.2 1.9 3 4.6 4.1 2.2.9 2.7.7 3.2.7.5-.1 1.5-.6 1.7-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+        واتساب
+      </a>
+      <a href="https://search.google.com/local/writereview?placeid=ChIJUUWOXi3F9RQR56TlDH-JaWU" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.5 9.7l5.9-.9z"/></svg>
+        قيّمنا على جوجل
+      </a>
+    </div>
+    <div class="foot-legal">
+      <span class="since">SINCE 1985</span>
+      <span>الإسكندرية، مصر</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
